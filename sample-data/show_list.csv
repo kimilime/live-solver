@@ -1,0 +1,5 @@
+﻿name,date,price,artist_list
+演出A,2025-11-11,400,艺人A;青木阳菜;小林由依
+演出B,2025-11-12,500,"艺人B;Mirror, Mirror;艺人C"
+演出C,2025-11-15,400,"艺人B;Mirror, Mirror;青木阳菜"
+演出D,2025-12-01,100,艺人X;艺人Y;艺人Z
